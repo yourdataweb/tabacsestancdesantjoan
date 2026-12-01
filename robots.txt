@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tabacsestancdesantjoan.vilanovailageltru.info/sitemap.xml
